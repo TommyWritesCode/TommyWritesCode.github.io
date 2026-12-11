@@ -1362,6 +1362,60 @@ main {
     text-shadow: 0 0 35px rgba(83, 246, 255, 0.24);
 }
 
+.paper-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+    margin-top: 2rem;
+}
+
+.paper-media__card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.35rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-small);
+    background: rgba(15, 23, 42, 0.58);
+}
+
+.paper-media__card h2 {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    letter-spacing: -0.03em;
+}
+
+.paper-media__card p {
+    margin: 0;
+    color: var(--text-soft);
+    font-size: 0.95rem;
+}
+
+.paper-media__card .paper-media__label {
+    color: var(--pink);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.paper-media__audio {
+    width: 100%;
+    margin-top: auto;
+}
+
+.paper-media__card .actions {
+    margin-top: auto;
+}
+
+@media (max-width: 700px) {
+    .paper-media {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 900px) {
     .hero__grid,
     .about-hero__grid,
@@ -1744,4 +1798,10 @@ main {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+.project-card .project-card__credit {
+    margin-top: 0.6rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
 }
